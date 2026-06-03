@@ -120,4 +120,3 @@ helm show chart charts/counter-app
 helm show values charts/counter-app
 ```
 
-Most useful ones for showing your senior: `helm list`, `helm history`, and `helm status` 🚀
